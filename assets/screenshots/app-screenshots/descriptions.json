@@ -1,0 +1,240 @@
+[
+  {
+    "filename": "01-login.png",
+    "title": "iSehat login page",
+    "route": "/login",
+    "status": "captured",
+    "description": "Login form with email and Google OAuth options."
+  },
+  {
+    "filename": "02-dashboard-today.png",
+    "title": "Dashboard — Today",
+    "route": "/dashboard",
+    "status": "captured",
+    "description": "Daily health summary and control center."
+  },
+  {
+    "filename": "03-dashboard-weekly.png",
+    "title": "Dashboard — Weekly View",
+    "route": "/dashboard/weekly",
+    "status": "captured",
+    "description": "Weekly dashboard view; currently resolves to the main dashboard while the distinct weekly UI is being finalized."
+  },
+  {
+    "filename": "04-dashboard-monthly.png",
+    "title": "Dashboard — Monthly Summary",
+    "route": "/dashboard/monthly",
+    "status": "captured",
+    "description": "Monthly dashboard view; currently resolves to the main dashboard while the distinct monthly UI is being finalized."
+  },
+  {
+    "filename": "05-daily-health-hub.png",
+    "title": "Daily Health Hub",
+    "route": "/daily-health-hub",
+    "status": "captured",
+    "description": "Daily health hub; currently resolves to the main dashboard while the dedicated hub UI is being finalized."
+  },
+  {
+    "filename": "06-measurements-new.png",
+    "title": "New Measurement",
+    "route": "/measurements/new",
+    "status": "captured",
+    "description": "Measurement selection and entry form."
+  },
+  {
+    "filename": "07-measurements-history.png",
+    "title": "Measurement History",
+    "route": "/measurements/history",
+    "status": "captured",
+    "description": "Historical measurement records and timeline."
+  },
+  {
+    "filename": "08-report-daily.png",
+    "title": "Daily Report",
+    "route": "/reports/daily",
+    "status": "captured",
+    "description": "Daily health report summary."
+  },
+  {
+    "filename": "09-report-weekly.png",
+    "title": "Weekly Report",
+    "route": "/reports/weekly",
+    "status": "captured",
+    "description": "Weekly aggregated health report."
+  },
+  {
+    "filename": "10-report-monthly.png",
+    "title": "Monthly Report",
+    "route": "/reports/monthly",
+    "status": "captured",
+    "description": "Monthly aggregated health report."
+  },
+  {
+    "filename": "11-report-doctor.png",
+    "title": "Doctor Report",
+    "route": "/reports/doctor",
+    "status": "captured",
+    "description": "PDF-ready report designed for healthcare providers."
+  },
+  {
+    "filename": "12-symptoms.png",
+    "title": "Symptom Log",
+    "route": "/symptoms",
+    "status": "captured",
+    "description": "Daily symptom logging with body area, VAS slider, mood, and duration."
+  },
+  {
+    "filename": "13-hydration.png",
+    "title": "Hydration Tracker",
+    "route": "/hydration",
+    "status": "captured",
+    "description": "Daily hydration intake tracker and quick-add controls."
+  },
+  {
+    "filename": "14-hydration-history.png",
+    "title": "Hydration History",
+    "route": "/hydration/history",
+    "status": "captured",
+    "description": "Historical water intake logs and source filtering."
+  },
+  {
+    "filename": "15-hydration-settings.png",
+    "title": "Hydration Settings",
+    "route": "/hydration/settings",
+    "status": "captured",
+    "description": "Hydration reminder settings and daily targets."
+  },
+  {
+    "filename": "16-cycle.png",
+    "title": "Cycle Tracking",
+    "route": "/cycle",
+    "status": "captured",
+    "description": "Period tracking calendar, phase indicators, and history."
+  },
+  {
+    "filename": "17-fasting.png",
+    "title": "Fasting",
+    "route": "/fasting",
+    "status": "captured",
+    "description": "Fasting timer and session tracking."
+  },
+  {
+    "filename": "18-medications.png",
+    "title": "Medications",
+    "route": "/medications",
+    "status": "captured",
+    "description": "Medication log and schedule management."
+  },
+  {
+    "filename": "19-patterns.png",
+    "title": "Patterns",
+    "route": "/patterns",
+    "status": "captured",
+    "description": "Health pattern detection and insights."
+  },
+  {
+    "filename": "20-reminders.png",
+    "title": "Reminders",
+    "route": "/reminders",
+    "status": "captured",
+    "description": "Measurement and hydration reminders configuration."
+  },
+  {
+    "filename": "21-ai-assistant.png",
+    "title": "AI Assistant",
+    "route": "/ai-assistant",
+    "status": "captured",
+    "description": "General AI assistant chat interface."
+  },
+  {
+    "filename": "22-ai-clinical.png",
+    "title": "AI Clinical Copilot",
+    "route": "/ai-clinical",
+    "status": "captured",
+    "description": "Clinical copilot chat for symptom checking and first-aid guidance."
+  },
+  {
+    "filename": "23-ai-memory.png",
+    "title": "AI Memory",
+    "route": "/ai-memory",
+    "status": "captured",
+    "description": "AI memory and context management settings."
+  },
+  {
+    "filename": "24-family.png",
+    "title": "Family & Caregiver",
+    "route": "/family",
+    "status": "captured",
+    "description": "Family member linking and caregiver invitations."
+  },
+  {
+    "filename": "25-caregiver.png",
+    "title": "Caregiver Dashboard",
+    "route": "/caregiver",
+    "status": "captured",
+    "description": "Caregiver overview dashboard for linked dependents."
+  },
+  {
+    "filename": "26-emergency.png",
+    "title": "Emergency Contacts",
+    "route": "/emergency-contacts",
+    "status": "captured",
+    "description": "Emergency contact management; currently resolves to the main dashboard while the dedicated contacts UI is being finalized."
+  },
+  {
+    "filename": "27-alerts.png",
+    "title": "Alerts",
+    "route": "/alerts",
+    "status": "captured",
+    "description": "Notifications and deterministic health alerts list."
+  },
+  {
+    "filename": "28-education.png",
+    "title": "Education",
+    "route": "/education",
+    "status": "captured",
+    "description": "Education content hub; currently resolves to the main dashboard while the education UI is being finalized."
+  },
+  {
+    "filename": "29-help.png",
+    "title": "Help Center",
+    "route": "/help",
+    "status": "captured",
+    "description": "Help center with search and articles; currently resolves to the main dashboard while the help UI is being finalized."
+  },
+  {
+    "filename": "30-settings-profile.png",
+    "title": "Profile Settings",
+    "route": "/settings/profile",
+    "status": "captured",
+    "description": "User profile and account settings."
+  },
+  {
+    "filename": "31-settings-app.png",
+    "title": "App Settings",
+    "route": "/settings/app",
+    "status": "captured",
+    "description": "Application settings including theme, language, and accessibility."
+  },
+  {
+    "filename": "32-settings-billing.png",
+    "title": "Billing Settings",
+    "route": "/settings/billing",
+    "status": "captured",
+    "description": "Subscription, invoices, and billing management."
+  },
+  {
+    "filename": "33-settings-telegram.png",
+    "title": "Telegram Settings",
+    "route": "/settings/telegram",
+    "status": "captured",
+    "description": "Telegram bot linking and notification settings; currently resolves to the main dashboard while the Telegram UI is being finalized."
+  },
+  {
+    "filename": "34-admin.png",
+    "title": "Admin Panel",
+    "route": "/admin",
+    "status": "captured",
+    "description": "Admin dashboard for RBAC, billing, and AI governance."
+  }
+]

@@ -1,0 +1,45 @@
+digraph data_boundaries {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=LR;
+    node [shape=box, style="rounded,filled"];
+    subgraph cluster_stores {
+        label="Data Stores"; color="#e0f7fa"; bgcolor="#e0f7fa";
+        D1_Store [label="Shared D1", fillcolor="white"];
+        ContentD1_Store [label="Content D1", fillcolor="white"];
+        Vectorize_Store [label="Vectorize", fillcolor="white"];
+        KV_Store [label="KV", fillcolor="white"];
+        R2_Store [label="R2", fillcolor="white"];
+        VPS_Store [label="WhatsApp VPS", fillcolor="white"];
+    }
+
+    subgraph cluster_access {
+        label="Access Matrix"; color="#f5f5f5"; bgcolor="#f5f5f5";
+        W1_Store [label="Worker #1", fillcolor="#fff3e0"];
+        W2_Store [label="Worker #2", fillcolor="#fff3e0"];
+        W3_Store [label="Worker #3", fillcolor="#fff3e0"];
+        W4_Store [label="Worker #4", fillcolor="#fff3e0"];
+        W5_Store [label="Worker #5", fillcolor="#fff3e0"];
+    }
+
+    D1_Store -> W1_Store [color="#2e7d32"];
+    D1_Store -> W2_Store [color="#2e7d32"];
+    D1_Store -> W3_Store [color="#2e7d32"];
+    D1_Store -> W4_Store [color="#2e7d32"];
+
+    ContentD1_Store -> W5_Store [color="#2e7d32"];
+
+    Vectorize_Store -> W2_Store [color="#2e7d32"];
+    KV_Store -> W2_Store [color="#2e7d32"];
+
+    R2_Store -> W1_Store [color="#2e7d32"];
+    R2_Store -> W3_Store [color="#2e7d32"];
+    R2_Store -> W4_Store [color="#2e7d32"];
+
+    VPS_Store -> W4_Store [color="#2e7d32"];
+
+}

@@ -1,0 +1,42 @@
+digraph request_flow {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=LR;
+    subgraph cluster_standard {
+        label="Standard Request"; style=filled; color="#e3f2fd"; bgcolor="#e3f2fd";
+        S1 [label="User logs\nmeasurement", fillcolor="white"];
+        S2 [label="App → Pages\nFunction", fillcolor="white"];
+        S3 [label="Worker #1\nvalidates & stores", fillcolor="white"];
+        S4 [label="Rule engine\nseverity", fillcolor="white"];
+        S5 [label="Response", fillcolor="white"];
+        S1 -> S2 -> S3 -> S4 -> S5;
+    }
+
+    subgraph cluster_ai {
+        label="AI Clinical Chat"; style=filled; color="#f3e5f5"; bgcolor="#f3e5f5";
+        A1 [label="User asks\nquestion", fillcolor="white"];
+        A2 [label="Worker #1 → #2", fillcolor="white"];
+        A3 [label="Pre-LLM\nred-flag check", fillcolor="white"];
+        A4 [label="LLM + 13-detector\nsafety runtime", fillcolor="white"];
+        A5 [label="Safe response", fillcolor="white"];
+        A1 -> A2 -> A3 -> A4 -> A5;
+    }
+
+    subgraph cluster_whatsapp {
+        label="WhatsApp Flow"; style=filled; color="#fce4ec"; bgcolor="#fce4ec";
+        W1n [label="User sends\nmessage", fillcolor="white"];
+        W2n [label="Baileys VPS", fillcolor="white"];
+        W3n [label="Worker #4", fillcolor="white"];
+        W4n [label="Worker #1/#2", fillcolor="white"];
+        W5n [label="Reply sent", fillcolor="white"];
+        W1n -> W2n -> W3n -> W4n -> W5n;
+    }
+
+    cluster_standard -> cluster_ai [style=invis];
+    cluster_ai -> cluster_whatsapp [style=invis];
+
+}

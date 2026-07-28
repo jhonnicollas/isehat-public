@@ -1,0 +1,240 @@
+[
+  {
+    "file": "01-login.png",
+    "title": "iSehat Login",
+    "finalUrl": "https://app.isehat.biz.id/login",
+    "headline": "Sign in to your health log",
+    "status": "captured"
+  },
+  {
+    "file": "02-dashboard-today.png",
+    "title": "Dashboard — Today",
+    "finalUrl": "https://app.isehat.biz.id/dashboard",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "03-dashboard-weekly.png",
+    "title": "Dashboard — Weekly View",
+    "finalUrl": "https://app.isehat.biz.id/dashboard/week",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "04-dashboard-monthly.png",
+    "title": "Dashboard — Monthly Summary",
+    "finalUrl": "https://app.isehat.biz.id/dashboard/month",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "05-daily-health-hub.png",
+    "title": "Daily Health Hub",
+    "finalUrl": "https://app.isehat.biz.id/daily-health",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "06-measurements-new.png",
+    "title": "New Measurement",
+    "finalUrl": "https://app.isehat.biz.id/measurements/new",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "07-measurements-history.png",
+    "title": "Measurement History",
+    "finalUrl": "https://app.isehat.biz.id/measurements/history",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "08-report-daily.png",
+    "title": "Daily Report",
+    "finalUrl": "https://app.isehat.biz.id/reports/daily",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "09-report-weekly.png",
+    "title": "Weekly Report",
+    "finalUrl": "https://app.isehat.biz.id/reports/weekly",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "10-report-monthly.png",
+    "title": "Monthly Report",
+    "finalUrl": "https://app.isehat.biz.id/reports/monthly",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "11-report-doctor.png",
+    "title": "Doctor Report",
+    "finalUrl": "https://app.isehat.biz.id/reports/doctor",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "12-symptoms.png",
+    "title": "Symptom Log",
+    "finalUrl": "https://app.isehat.biz.id/symptoms",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "13-hydration.png",
+    "title": "Hydration",
+    "finalUrl": "https://app.isehat.biz.id/hydration",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "14-hydration-history.png",
+    "title": "Hydration History",
+    "finalUrl": "https://app.isehat.biz.id/hydration/history",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "15-hydration-settings.png",
+    "title": "Hydration Settings",
+    "finalUrl": "https://app.isehat.biz.id/hydration/settings",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "16-cycle.png",
+    "title": "Cycle Tracking",
+    "finalUrl": "https://app.isehat.biz.id/cycle",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "17-fasting.png",
+    "title": "Fasting & Medication",
+    "finalUrl": "https://app.isehat.biz.id/tracker",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "18-medications.png",
+    "title": "Medication",
+    "finalUrl": "https://app.isehat.biz.id/tracker",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "19-patterns.png",
+    "title": "Patterns",
+    "finalUrl": "https://app.isehat.biz.id/patterns",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "20-reminders.png",
+    "title": "Reminders",
+    "finalUrl": "https://app.isehat.biz.id/reminders",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "21-ai-assistant.png",
+    "title": "AI Assistant",
+    "finalUrl": "https://app.isehat.biz.id/ai-assistant",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "22-ai-clinical.png",
+    "title": "AI Clinical Copilot",
+    "finalUrl": "https://app.isehat.biz.id/ai-clinical",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "23-ai-memory.png",
+    "title": "AI Memory",
+    "finalUrl": "https://app.isehat.biz.id/ai-memory",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "24-family.png",
+    "title": "Family & Caregiver",
+    "finalUrl": "https://app.isehat.biz.id/family",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "25-caregiver.png",
+    "title": "Caregiver Dashboard",
+    "finalUrl": "https://app.isehat.biz.id/family",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "26-emergency.png",
+    "title": "Emergency Contacts",
+    "finalUrl": "https://app.isehat.biz.id/emergency",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "27-alerts.png",
+    "title": "Alerts",
+    "finalUrl": "https://app.isehat.biz.id/alerts",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "28-education.png",
+    "title": "Education",
+    "finalUrl": "https://app.isehat.biz.id/kb",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "29-help.png",
+    "title": "Help Center",
+    "finalUrl": "https://app.isehat.biz.id/manual",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "30-settings-profile.png",
+    "title": "Profile Settings",
+    "finalUrl": "https://app.isehat.biz.id/settings/profile",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "31-settings-app.png",
+    "title": "App Settings",
+    "finalUrl": "https://app.isehat.biz.id/settings/app",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "32-settings-billing.png",
+    "title": "Billing",
+    "finalUrl": "https://app.isehat.biz.id/settings/billing",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "33-settings-telegram.png",
+    "title": "Telegram Settings",
+    "finalUrl": "https://app.isehat.biz.id/telegram",
+    "headline": "iSehat",
+    "status": "captured"
+  },
+  {
+    "file": "34-admin.png",
+    "title": "Admin Panel",
+    "finalUrl": "https://app.isehat.biz.id/admin",
+    "headline": "iSehat",
+    "status": "captured"
+  }
+]

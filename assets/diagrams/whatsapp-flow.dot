@@ -1,0 +1,27 @@
+digraph whatsapp_flow {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=LR;
+    subgraph cluster_inbound {
+        label="Inbound"; style=filled; color="#e8f5e9"; bgcolor="#e8f5e9";
+        I1 [label="User sends\nmessage", fillcolor="white"];
+        I2 [label="Baileys VPS", fillcolor="white"];
+        I3 [label="Worker #4", fillcolor="white"];
+        I4 [label="Worker #1/#2", fillcolor="white"];
+        I5 [label="Reply via\nBaileys", fillcolor="white"];
+        I1 -> I2 -> I3 -> I4 -> I5;
+    }
+
+    subgraph cluster_outbound {
+        label="Outbound"; style=filled; color="#fff3e0"; bgcolor="#fff3e0";
+        O1 [label="Worker #1/#3\ntriggers", fillcolor="white"];
+        O2 [label="Baileys VPS", fillcolor="white"];
+        O3 [label="User receives\nmessage", fillcolor="white"];
+        O1 -> O2 -> O3;
+    }
+
+}

@@ -1,0 +1,50 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# Private directories
+screenshots-private/
+internal/
+private/
+secrets/
+exports-private/
+audit-private/
+
+# Source code and config (should never be in this repo)
+*.sql
+*.toml
+*.cjs
+ecosystem.config.cjs
+Dockerfile
+docker-compose.yml
+wrangler.toml
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+vite.config.*
+astro.config.*
+tsconfig*.json
+playwright.config.*
+eslint.config.*
+
+# Temporary prompt files
+PROMPT_*.md

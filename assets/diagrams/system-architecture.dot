@@ -1,0 +1,65 @@
+digraph system_architecture {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=TB;
+    node [style="rounded,filled"];
+
+    subgraph cluster_users {
+        label="Users"; style=filled; color="#e3f2fd"; bgcolor="#e3f2fd";
+        Visitor [label="Public Visitor", fillcolor="#e3f2fd"];
+        User [label="End User", fillcolor="#e3f2fd"];
+        Editor [label="Content Editor", fillcolor="#e3f2fd"];
+    }
+
+    subgraph cluster_frontends {
+        label="Frontends (Cloudflare Pages)"; style=filled; color="#e8f5e9"; bgcolor="#e8f5e9";
+        Site [label="Public Website\n(Astro SSG)", fillcolor="#e8f5e9"];
+        App [label="End-User App\n(React SPA + PWA)", fillcolor="#e8f5e9"];
+        Content [label="Content Engine\n(Admin)", fillcolor="#e8f5e9"];
+    }
+
+    subgraph cluster_workers {
+        label="Backend Workers"; style=filled; color="#fff3e0"; bgcolor="#fff3e0";
+        W1 [label="Worker #1\nAPI Gateway", fillcolor="#fff3e0"];
+        W2 [label="Worker #2\nAI Orchestrator", fillcolor="#f3e5f5"];
+        W3 [label="Worker #3\nJobs", fillcolor="#fff3e0"];
+        W4 [label="Worker #4\nWebhooks", fillcolor="#fff3e0"];
+        W5 [label="Worker #5\nContent Backend", fillcolor="#fff3e0"];
+    }
+
+    subgraph cluster_data {
+        label="Data & AI"; style=filled; color="#e0f7fa"; bgcolor="#e0f7fa";
+        D1 [label="Shared D1", fillcolor="#e0f7fa"];
+        R2 [label="R2 Storage", fillcolor="#e0f7fa"];
+        Vectorize [label="Vectorize\nAI Memory", fillcolor="#e0f7fa"];
+        KV [label="KV Cache", fillcolor="#e0f7fa"];
+        ContentD1 [label="Content D1\n(separate)", fillcolor="#e0f7fa"];
+    }
+
+    WhatsApp [label="WhatsApp Engine\n(Baileys VPS)", fillcolor="#fce4ec"];
+
+    Visitor -> Site;
+    User -> App;
+    Editor -> Content;
+
+    Site -> W1;
+    App -> W1;
+    Content -> W5;
+
+    W1 -> W2 [label="service binding"];
+    W1 -> D1;
+    W1 -> R2;
+    W2 -> D1;
+    W2 -> Vectorize;
+    W2 -> KV;
+    W3 -> D1;
+    W3 -> R2;
+    W4 -> D1;
+    W4 -> WhatsApp;
+    W5 -> ContentD1;
+
+}

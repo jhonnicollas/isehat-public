@@ -1,0 +1,18 @@
+digraph ai_safety_pipeline {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=LR;
+    PreCheck [label="Pre-LLM Checks\n(red-flag, injection)", fillcolor="#f57c00"];
+    LLM [label="LLM", fillcolor="#f3e5f5"];
+    Detectors [label="13-Detector\nSafety Runtime", fillcolor="#f57c00"];
+    Decision [shape=box, label="Decision", fillcolor="#e0f7fa"];
+
+    PreCheck -> LLM [label="safe"];
+    LLM -> Detectors;
+    Detectors -> Decision [label="ALLOW / REWRITE / BLOCK / FLAG / EMERGENCY / DEGRADE"];
+
+}

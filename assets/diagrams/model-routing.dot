@@ -1,0 +1,18 @@
+digraph model_routing {
+
+    graph [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=14, rankdir=LR, nodesep=0.6, ranksep=1.2, splines=ortho, bgcolor="white"];
+    node [fontname="Segoe UI,Roboto,Helvetica,Arial", shape=box, style="rounded,filled", fontsize=11, margin="0.15,0.08"];
+    edge [fontname="Segoe UI,Roboto,Helvetica,Arial", fontsize=10, color="#546e7a"];
+
+
+    rankdir=TB;
+    Gateway [label="AI Gateway", fillcolor="#e0f7fa"];
+    Primary [label="Primary\nExternal Provider", fillcolor="#2e7d32"];
+    Secondary [label="Secondary\nExternal Provider", fillcolor="#f57c00"];
+    Fallback [label="Fallback\nWorkers AI", fillcolor="#c62828"];
+
+    Gateway -> Primary [label="1st"];
+    Primary -> Secondary [label="fail"];
+    Secondary -> Fallback [label="fail"];
+
+}
